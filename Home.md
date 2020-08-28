@@ -17,5 +17,5 @@ What to get updated when new episode releases? Subscribe the anime for notificat
 
 ## Further Readings
 
-* [Build and Installation Guide](//github.com/SuperMarcus/NineAnimator#build--install)
+* [Build and Installation Guide](https://github.com/SuperMarcus/NineAnimator/blob/master/docs/installation.md)
 * [Full Documentation](//github.com/SuperMarcus/NineAnimator/blob/master/README.md)
